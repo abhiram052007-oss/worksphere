@@ -27,3 +27,12 @@ A full-stack project management and team collaboration platform inspired by Jira
 
 ## Project Status
 Day 1 - Project initialization.
+
+## Project Goals
+
+- Learn complete full-stack development.
+- Build a real-world SaaS application.
+- Practice frontend and backend integration.
+- Learn database management.
+- Implement authentication and authorization.
+
