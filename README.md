@@ -36,3 +36,16 @@ Day 1 - Project initialization.
 - Learn database management.
 - Implement authentication and authorization.
 
+## Main Modules
+
+1. User Authentication
+2. Workspace Management
+3. Project Management
+4. Task Management
+5. Kanban Boards
+6. Team Collaboration
+7. Real-time Chat
+8. Notifications
+9. File Management
+10. Analytics
+11. AI Assistant
