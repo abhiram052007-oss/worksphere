@@ -1,0 +1,29 @@
+
+# WorkSphere
+
+WorkSphere is a full-stack project management and team collaboration platform inspired by Jira, Trello, and Slack.
+
+## Features
+- User authentication
+- Workspace and team management
+- Project management
+- Task management
+- Kanban boards
+- Real-time chat
+- Notifications
+- File management
+- Project analytics
+- AI assistant
+
+## Technology Stack
+
+- Frontend: React, Vite, Tailwind CSS
+- Backend: Python, FastAPI
+- Database: PostgreSQL, SQLAlchemy
+- Authentication: JWT
+- Tools: Git, GitHub, Postman, Docker
+- AI: Gemini API
+
+## Development Status
+
+Currently in Day 1: Project initialization.
