@@ -1,29 +1,26 @@
 
-# WorkSphere
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
 
-WorkSphere is a full-stack project management and team collaboration platform inspired by Jira, Trello, and Slack.
+# Node
+node_modules/
+dist/
 
-## Features
-- User authentication
-- Workspace and team management
-- Project management
-- Task management
-- Kanban boards
-- Real-time chat
-- Notifications
-- File management
-- Project analytics
-- AI assistant
+# Environment variables
+.env
+.env.*
+!.env.example
 
-## Technology Stack
+# IDE
+.vscode/
+.idea/
 
-- Frontend: React, Vite, Tailwind CSS
-- Backend: Python, FastAPI
-- Database: PostgreSQL, SQLAlchemy
-- Authentication: JWT
-- Tools: Git, GitHub, Postman, Docker
-- AI: Gemini API
+# Logs
+*.log
 
-## Development Status
-
-Currently in Day 1: Project initialization.
+# OS
+.DS_Store
+Thumbs.db
